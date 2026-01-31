@@ -154,6 +154,21 @@ If the Glic icon still doesn't appear after successfully running the script, ple
 
 
 
-## POWER BY GEMINI
+---
+
+## ⚖️ Copyright & License / 版权与授权
+
+### English
+- **Copyright**: © 2026 [Your Name/Handle]. All rights reserved.
+- **Secondary Creation**: Any derivative works, secondary creation, or redistribution of this script in any form is **strictly prohibited** without explicit written authorization from the original author.
+- **Disclaimer**: This tool is provided for educational and experimental purposes only. The author is not responsible for any data loss or issues caused by the use of this script.
+
+### 中文
+- **版权所有**：© 2026 [您的名字/昵称]。保留所有权利。
+- **二次创作授权**：
+    - 本脚本受版权保护。
+    - **严禁**未经授权擅自对本脚本进行二次创作、逻辑修改后重新发布或用于任何形式的商业用途。
+    - 如需进行二次开发、整合或大面积转载，**必须**事先联系原作者并获得授权。
+- **免责声明**：本工具仅供学习和实验研究使用。作者不对因使用本脚本导致的任何数据丢失或浏览器异常负责。使用前请自行评估风险。
 
 
