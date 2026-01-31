@@ -29,7 +29,7 @@ This script is a robust, one-click automation tool for Windows users to manage t
 
 ### 🚀 How to Use
 
-1. **Save the Script**: download  the [the V4 code](Chrome_Glic_Tool_V4.bat) file.
+1. **Save the Script**: Copy [the V4 code](Chrome_Glic_Tool_V4.bat) into a text file and save it as Chrome_Glic_Tool_V4.bat
 2. **Run as Admin**: **Right-click** the file and select **"Run as Administrator"**.
 3. **Choose Option**:
 * Press `1` to Enable Glic & English UI.
@@ -98,7 +98,7 @@ If the Glic icon still doesn't appear after successfully running the script, ple
 
 ### 🚀 使用方法
 
-1. **保存脚本**：将 [代码文件](Chrome_Glic_Tool_V4.bat)直接下载至本地。
+1. **保存脚本**：将 [V4 代码](Chrome_Glic_Tool_V4.bat)粘贴至记事本，另存为 Chrome_Glic_Tool_V4.bat
 2. **管理员运行**：**必须右键点击该文件，选择“以管理员身份运行”**。
 3. **菜单选择**：
 * 按 `1`：开启 Glic 助手 + 英文界面。
