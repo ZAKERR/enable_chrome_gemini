@@ -1,5 +1,22 @@
 @echo off
 setlocal enabledelayedexpansion
+:: 先切 UTF-8
+chcp 65001 >nul
+set "__USE_UTF8=1"
+
+:: UTF-8 探测
+for /f %%A in ('echo 测试') do set "__UTF8_OK=1"
+if not defined __UTF8_OK (
+    set "__USE_UTF8="
+)
+
+:: ⚠️ 只要要用 more / findstr 抽脚本，一定在 UTF-8 下做
+if defined __USE_UTF8 (
+    rem --- more / findstr / powershell 抽脚本都在这里 ---
+) else (
+    rem --- 不抽脚本，或者走备用逻辑 ---
+    chcp 936 >nul
+)
 
 :: 1. 自动请求管理员权限
 >nul 2>&1 "%SYSTEMROOT%\system32\cacls.exe" "%SYSTEMROOT%\system32\config\system"
