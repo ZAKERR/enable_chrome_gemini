@@ -29,11 +29,11 @@ This script is a robust, one-click automation tool for Windows users to manage t
 
 ### 🚀 How to Use
 
-1. **Save the Script**: Copy [the V4 code](Chrome_Glic_Tool_V4.bat) into a text file and save it as Chrome_Glic_Tool_V4.bat
-2. **Run as Admin**: **Right-click** the file and select **"Run as Administrator"**.
-3. **Choose Option**:
+1. **Run the Script**: Right-click [enable-chrome-ai.ps1](enable-chrome-ai.ps1) and choose **Run with PowerShell** (or run it from PowerShell).
+2. **Choose Option** (interactive menu):
 * Press `1` to Enable Glic & English UI.
 * Press `2` to Restore Chinese UI & Disable Glic.
+* Press `3` to print current status without modifying files.
 
 
 4. **Wait**: The script will handle process termination and file patching automatically.
@@ -98,11 +98,11 @@ If the Glic icon still doesn't appear after successfully running the script, ple
 
 ### 🚀 使用方法
 
-1. **保存脚本**：将 [V4 代码](Chrome_Glic_Tool_V4.bat)粘贴至记事本，另存为 Chrome_Glic_Tool_V4.bat
-2. **管理员运行**：**必须右键点击该文件，选择“以管理员身份运行”**。
-3. **菜单选择**：
+1. **运行脚本**：右键 [enable-chrome-ai.ps1](enable-chrome-ai.ps1)，选择“使用 PowerShell 运行”（或在 PowerShell 中执行）。
+2. **菜单选择**（交互菜单）：
 * 按 `1`：开启 Glic 助手 + 英文界面。
 * 按 `2`：关闭 Glic 助手 + 还原中文界面。
+* 按 `3`：仅查看当前状态（不修改文件）。
 
 
 4. **等待完成**：脚本会自动处理所有逻辑并重启 Chrome。
